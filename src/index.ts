@@ -72,58 +72,58 @@
 // alex.name = null 
 
 
-// type Level = 'junior' | 'midle' | 'senioir';
+type Level = 'junior' | 'midle' | 'senioir';
 
-// interface Developer {
-//     login: string;
-//     skils: string[]; // -   масив строк 
-//     isLookingForJob?: boolean;
-//     level: Level;
-// }
+interface Developer {
+    login: string;
+    skils: string[]; // -   масив строк 
+    isLookingForJob?: boolean;
+    level: Level;
+}
 
-// const vkatNenaZalypy: Developer = {
-//     login: 'dev_zalypkin',
-//     skils: ['с++', 'python','JS'],
-//     isLookingForJob: true,
-//     level: 'midle'
-
-
-// };
+const vkatNenaZalypy: Developer = {
+    login: 'dev_zalypkin',
+    skils: ['с++', 'python','JS'],
+    isLookingForJob: true,
+    level: 'midle'
 
 
+};
 
 
-// interface IProduct {
-//     id: string;
-//     price: number;
-//     title: string;
-// }
 
-// interface ICartEntry  {
-//     product: IProduct;
-//     quantity: number;
 
-// }
+interface IProduct {
+    id: string;
+    price: number;
+    title: string;
+}
 
-// function calculateTotal(cart:ICartEntry[]):number {
-//     let total = 0 
-//     for (const item of cart ) {
-//         total += item.product.price * item.quantity;
-//     }
-//     return total;
-// }
+interface ICartEntry  {
+    product: IProduct;
+    quantity: number;
 
-// const cart: ICartEntry[] =[
-//     { product: {id: '1212', price: 1255, title: 'MacBook',},
-//       quantity: 5
-//     },
+}
 
-//     {
-//       product: {id:'1313',price:2555, title:'Lenovo',},
-//       quantity: 10
+function calculateTotal(cart:ICartEntry[]):number {
+    let total = 0 
+    for (const item of cart ) {
+        total += item.product.price * item.quantity;
+    }
+    return total;
+}
 
-//     },
-// ]
+const cart: ICartEntry[] =[
+    { product: {id: '1212', price: 1255, title: 'MacBook',},
+      quantity: 5
+    },
 
-// const result = calculateTotal(cart);
-// console.log(result);
+    {
+      product: {id:'1313',price:2555, title:'Lenovo',},
+      quantity: 10
+
+    },
+]
+
+const result = calculateTotal(cart);
+console.log(result);
